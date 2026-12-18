@@ -1,16 +1,20 @@
-## Hi there 👋
+# Bonjour 👋
 
-<!--
-**TaoCtz123/TaoCtz123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚧 **Projet en cours de développement !**
 
-Here are some ideas to get you started:
+Je travaille actuellement sur un nouveau projet. Les premiers fichiers seront disponibles prochainement.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- État : en développement
+- Dernière mise à jour : décembre 2026
+
+## English
+
+# Hello 👋
+
+🚧 **Project currently in progress!**
+
+I am currently working on a new project. The first files will be available soon.
+
+- Status: in development
+- Last updated: December 2026
+```
